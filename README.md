@@ -1,41 +1,97 @@
 
-<h1 align="center">Hi, I'm Yiğit Arda Öztürk</h1>
+<h1 align="center">Yiğit Arda Öztürk</h1>
+
+<h3 align="center">AI Developer | Software Developer | Digital Creator</h3>
 
 <p align="center">
-  <strong>AI Developer · Software Developer · Digital Creator</strong>
+  Building AI-powered applications, intelligent tools and digital products.
 </p>
 
 <p align="center">
-  Building AI-powered applications, useful tools, and digital products.
+  <a href="https://github.com/yigitardaozturk">
+    <img src="https://img.shields.io/badge/GitHub-yigitardaozturk-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Türkiye-red?style=for-the-badge" />
 </p>
 
 ---
 
-### About Me
+## About Me
 
-- Exploring the intersection of AI and software development.
-- Building applications, automation tools, and web projects.
-- Interested in open-source software and practical AI solutions.
-- Always learning and working on new ideas.
+I'm Yiğit Arda Öztürk, a developer and digital creator interested in building useful software and exploring the possibilities of artificial intelligence.
 
-### Technologies & Tools
+I enjoy turning ideas into functional products, experimenting with emerging technologies, and developing tools that solve real-world problems.
+
+- Building AI-powered applications and automation tools.
+- Developing web and mobile applications.
+- Exploring LLMs and modern AI technologies.
+- Working on independent software projects.
+- Interested in open-source development.
+
+## Tech Stack
+
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
 </p>
 
-### Current Focus
+### Frameworks & Development
 
-- AI-powered applications
-- Web and mobile development
-- Automation and developer tools
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flutter,dart" />
+</p>
+
+### Backend & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,git,github,vscode" />
+</p>
+
+### AI & Artificial Intelligence
+
+<p>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Automation-000000?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
 
 ---
 
+## GitHub Statistics
+
 <p align="center">
-  <i>Building, learning, and improving — one project at a time.</i>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yigitardaozturk&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yigitardaozturk&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=yigitardaozturk&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+## Current Focus
+
+- AI-powered software and intelligent applications.
+- Full-stack web development.
+- Mobile application development.
+- Automation and developer productivity tools.
+- Open-source projects.
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://www.youtube.com/@yigitardaozturk">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://github.com/yigitardaozturk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Turning ideas into reality through code."</i>
 </p>
